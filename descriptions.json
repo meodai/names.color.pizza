@@ -8445,14 +8445,6 @@
     "model": "describer"
   },
   {
-    "name": "Apricot Orange",
-    "hex": "#c86b3c",
-    "ai": true,
-    "kind": "thing",
-    "description": "Dried apricot leather, a bit too long in the sun, now a warm brown.",
-    "model": "describer"
-  },
-  {
     "name": "Apricot Preserves",
     "hex": "#eeb192",
     "ai": true,
@@ -15598,14 +15590,6 @@
     "model": "describer"
   },
   {
-    "name": "Ballet Cream",
-    "hex": "#fc8258",
-    "ai": true,
-    "kind": "thing",
-    "description": "Tutu pink meets creamy butter, but lands as a vibrant orange slipper.",
-    "model": "describer"
-  },
-  {
     "name": "Ballet Rose",
     "hex": "#d3adb1",
     "ai": true,
@@ -19692,15 +19676,6 @@
     "model": "describer"
   },
   {
-    "name": "Beige Red",
-    "hex": "#de9408",
-    "ai": true,
-    "kind": "plain",
-    "hidden": "Beet could sound like beaut, but Beige doesn't have that issue, however Beige can be a wordplay on 'beech' or not, but Red is paired with it",
-    "description": "Orange, not beige, and definitely not red.",
-    "model": "describer"
-  },
-  {
     "name": "Beige Royal",
     "hex": "#cfc8b8",
     "ai": true,
@@ -23199,14 +23174,6 @@
     "ai": true,
     "kind": "thing",
     "description": "Dark, shadowy pine needles under the black branches of an evergreen.",
-    "model": "describer"
-  },
-  {
-    "name": "Black Plum",
-    "hex": "#77606f",
-    "ai": true,
-    "kind": "thing",
-    "description": "Dried plum skin, wrinkled and dusty from the tree.",
     "model": "describer"
   },
   {
@@ -35686,14 +35653,6 @@
     "kind": "place",
     "reference": "Burgundy wine region, France",
     "description": "Dark, rich wine from the French countryside, almost black in the cellar.",
-    "model": "describer"
-  },
-  {
-    "name": "Burgundy Grey",
-    "hex": "#dadba0",
-    "ai": true,
-    "kind": "plain",
-    "description": "Soft, pale beige with no hint of wine.",
     "model": "describer"
   },
   {
@@ -64457,14 +64416,6 @@
     "model": "describer"
   },
   {
-    "name": "Dark Yellow",
-    "hex": "#e7bf8e",
-    "ai": true,
-    "kind": "plain",
-    "description": "Not dark, not bright yellow: a soft beige with a hint of lemon.",
-    "model": "describer"
-  },
-  {
     "name": "Darkest Dungeon",
     "hex": "#660011",
     "ai": true,
@@ -69740,14 +69691,6 @@
     "model": "describer"
   },
   {
-    "name": "Dirty Brown",
-    "hex": "#b5651e",
-    "ai": true,
-    "kind": "plain",
-    "description": "Muddy earth, like terracotta left outside.",
-    "model": "describer"
-  },
-  {
     "name": "Dirty Green",
     "hex": "#667e2c",
     "ai": true,
@@ -73624,14 +73567,6 @@
     "kind": "thing",
     "reference": "dusky violet flower",
     "description": "Faded petal, as grey as the hour when day turns to night.",
-    "model": "describer"
-  },
-  {
-    "name": "Dusky Yellow",
-    "hex": "#ffff05",
-    "ai": true,
-    "kind": "plain",
-    "description": "Sunshine yellow, but called dusky, like the moment before streetlights turn on.",
     "model": "describer"
   },
   {
@@ -86571,14 +86506,6 @@
     "model": "describer"
   },
   {
-    "name": "Flat Yellow",
-    "hex": "#fff005",
-    "ai": true,
-    "kind": "plain",
-    "description": "Lemon-yellow, no shade or shadow, just flat-out bright.",
-    "model": "describer"
-  },
-  {
     "name": "Flattered Flamingo",
     "hex": "#ee6655",
     "ai": true,
@@ -90846,14 +90773,6 @@
     "ai": true,
     "kind": "thing",
     "description": "Just-ironed sheets, smelling like a line dried in the sun.",
-    "model": "describer"
-  },
-  {
-    "name": "Fresh Mint",
-    "hex": "#2a5443",
-    "ai": true,
-    "kind": "thing",
-    "description": "Forest floor, damp and mossy, not the bright stuff in toothpaste.",
     "model": "describer"
   },
   {
@@ -152067,15 +151986,6 @@
     "model": "describer"
   },
   {
-    "name": "Moegi Green",
-    "hex": "#f19172",
-    "ai": true,
-    "kind": "thing",
-    "reference": "Japanese for sprout",
-    "description": "Sprouted, like the first green shoots of a Japanese garden, but here in warm peach tones.",
-    "model": "describer"
-  },
-  {
     "name": "Moelleux au Chocolat",
     "hex": "#553311",
     "ai": true,
@@ -160110,14 +160020,6 @@
     "model": "describer"
   },
   {
-    "name": "New Amber",
-    "hex": "#6d3b24",
-    "ai": true,
-    "kind": "plain",
-    "description": "Brown, like fossil resin that's lost its glow.",
-    "model": "describer"
-  },
-  {
     "name": "New Avocado",
     "hex": "#bdb264",
     "ai": true,
@@ -167411,14 +167313,6 @@
     "model": "describer"
   },
   {
-    "name": "Orange Chocolate",
-    "hex": "#f3c775",
-    "ai": true,
-    "kind": "thing",
-    "description": "Peachy filling of a chocolate truffle, not the cocoa shell.",
-    "model": "describer"
-  },
-  {
     "name": "Orange Clay",
     "hex": "#e6a57f",
     "ai": true,
@@ -170900,14 +170794,6 @@
     "kind": "thing",
     "reference": "jasper mineral",
     "description": "Faded jasper, worn down to a gentle peachy pink.",
-    "model": "describer"
-  },
-  {
-    "name": "Pale Khaki",
-    "hex": "#998877",
-    "ai": true,
-    "kind": "plain",
-    "description": "Dusty, worn military uniform, faded from sand and sun.",
     "model": "describer"
   },
   {
@@ -196865,14 +196751,6 @@
     "model": "describer"
   },
   {
-    "name": "Reddish White",
-    "hex": "#fff8d5",
-    "ai": true,
-    "kind": "plain",
-    "description": "Soft, creamy white with a hint of warmth.",
-    "model": "describer"
-  },
-  {
     "name": "Reddy Brown",
     "hex": "#6e1005",
     "ai": true,
@@ -202489,14 +202367,6 @@
     "model": "describer"
   },
   {
-    "name": "Rose Tan",
-    "hex": "#fae8e1",
-    "ai": true,
-    "kind": "plain",
-    "description": "Petal-soft, the colour of the inside of a rose.",
-    "model": "describer"
-  },
-  {
     "name": "Rose Tattoo",
     "hex": "#e1a890",
     "ai": true,
@@ -206070,14 +205940,6 @@
     "ai": true,
     "kind": "thing",
     "description": "Fresh herbs, a little wilted, with a whisper of the wisdom of the plant.",
-    "model": "describer"
-  },
-  {
-    "name": "Sage Green",
-    "hex": "#887766",
-    "ai": true,
-    "kind": "plain",
-    "description": "Dried sage leaves, soft and muted, with no hint of fresh herb.",
     "model": "describer"
   },
   {
@@ -217817,14 +217679,6 @@
     "model": "describer"
   },
   {
-    "name": "Silver Rust",
-    "hex": "#c9a0df",
-    "ai": true,
-    "kind": "thing",
-    "description": "Lavender tarnish, where silver meets rust, but neither shines.",
-    "model": "describer"
-  },
-  {
     "name": "Silver Sage",
     "hex": "#8e8572",
     "ai": true,
@@ -220920,14 +220774,6 @@
     "ai": true,
     "kind": "plain",
     "description": "Ashen grey, a violet obscured by smoke, not a flower in sight.",
-    "model": "describer"
-  },
-  {
-    "name": "Smoky White",
-    "hex": "#aeada3",
-    "ai": true,
-    "kind": "plain",
-    "description": "Grey with a whisper of smoke, not quite white.",
     "model": "describer"
   },
   {
@@ -226828,14 +226674,6 @@
     "kind": "thing",
     "reference": "sea sponges",
     "description": "Porous, dull brown, like the ocean floor's gentle filters.",
-    "model": "describer"
-  },
-  {
-    "name": "Sponge Cake",
-    "hex": "#fffe40",
-    "ai": true,
-    "kind": "thing",
-    "description": "Bright as lemon curd on a sunny cake, light as the sponge it's named after.",
     "model": "describer"
   },
   {
@@ -235247,15 +235085,6 @@
     "reference": "Sussie, possibly the duo or the film",
     "description": "Bright turquoise, cheerful as a nickname shouted across a pool.",
     "model": "claude"
-  },
-  {
-    "name": "Susu Green",
-    "hex": "#887f7a",
-    "ai": true,
-    "kind": "thing",
-    "reference": "susu, an informal money pooling scheme",
-    "description": "Dusty savings, tucked away in a worn susu box.",
-    "model": "describer"
   },
   {
     "name": "Susu-Take Bamboo",
@@ -260412,14 +260241,6 @@
     "model": "describer"
   },
   {
-    "name": "Whisper Pink",
-    "hex": "#d4c5b4",
-    "ai": true,
-    "kind": "mood",
-    "description": "Soft as a secret, this pale pink is barely spoken.",
-    "model": "describer"
-  },
-  {
     "name": "Whisper Ridge",
     "hex": "#c9c3b5",
     "ai": true,
@@ -263435,14 +263256,6 @@
     "ai": true,
     "kind": "thing",
     "description": "Oak barrel wood, infused with red wine and time.",
-    "model": "describer"
-  },
-  {
-    "name": "Wine Bottle",
-    "hex": "#d3d6c4",
-    "ai": true,
-    "kind": "thing",
-    "description": "Dusty bottle green, the empty kind left on the table.",
     "model": "describer"
   },
   {
@@ -270848,5 +270661,209 @@
     "reference": "Technoblade, a Minecraft YouTuber, and his pig skin",
     "description": "Soft piglet pink of the crowned pig skin worn by Technoblade, the late Minecraft YouTuber who insisted that Technoblade never dies.",
     "model": "claude"
+  },
+  {
+    "name": "Dirty Brown",
+    "hex": "#6e5a44",
+    "ai": true,
+    "kind": "plain",
+    "description": "Dusty, like forgotten shoes or a shelf that needs wiping.",
+    "model": "describer"
+  },
+  {
+    "name": "Smoky White",
+    "hex": "#dde0e2",
+    "ai": true,
+    "kind": "plain",
+    "description": "Greyish mist that hasn't cleared yet, still holding its breath.",
+    "model": "describer"
+  },
+  {
+    "name": "New Amber",
+    "hex": "#d97e1c",
+    "ai": true,
+    "kind": "plain",
+    "description": "Vibrant, glowing orange, like tree resin set aflame.",
+    "model": "describer"
+  },
+  {
+    "name": "Burgundy Grey",
+    "hex": "#6b535b",
+    "ai": true,
+    "kind": "plain",
+    "description": "Dusty, aged wine, more grey than grape.",
+    "model": "describer"
+  },
+  {
+    "name": "Flat Yellow",
+    "hex": "#d9c55f",
+    "ai": true,
+    "kind": "plain",
+    "description": "Mellow, matte yellow, no gloss or glow.",
+    "model": "describer"
+  },
+  {
+    "name": "Reddish White",
+    "hex": "#f5ebeb",
+    "ai": true,
+    "kind": "plain",
+    "description": "Whiter than a blush, barely touched with red.",
+    "model": "describer"
+  },
+  {
+    "name": "Dusky Yellow",
+    "hex": "#c2a84e",
+    "ai": true,
+    "kind": "plain",
+    "description": "Sunset gold, dimmed as if at dusk.",
+    "model": "describer"
+  },
+  {
+    "name": "Ai Slop Purple",
+    "hex": "#7954f1",
+    "ai": true,
+    "kind": "thing",
+    "description": "Rich purple splattered on a painter's overall, the kind that's worn like a badge.",
+    "model": "describer"
+  },
+  {
+    "name": "Beige Red",
+    "hex": "#c48a70",
+    "ai": true,
+    "kind": "plain",
+    "description": "Dusty earth, a little reddish, like terracotta left outside.",
+    "model": "describer"
+  },
+  {
+    "name": "Fresh Mint",
+    "hex": "#5ce1a8",
+    "ai": true,
+    "kind": "thing",
+    "description": "Pale as a just-picked leaf, the color of a refreshing breath.",
+    "model": "describer"
+  },
+  {
+    "name": "Apricot Orange",
+    "hex": "#ffb27f",
+    "ai": true,
+    "kind": "thing",
+    "description": "Vibrant as the flesh of a ripe apricot, glowing with orange.",
+    "model": "describer"
+  },
+  {
+    "name": "Orange Chocolate",
+    "hex": "#8c421c",
+    "ai": true,
+    "kind": "thing",
+    "description": "Dark, rich chocolate, with no orange in sight, just deep cocoa.",
+    "model": "describer"
+  },
+  {
+    "name": "Sage Green",
+    "hex": "#9caf88",
+    "ai": true,
+    "kind": "plain",
+    "description": "Dried herb green, soft as a handful of wilted sage leaves.",
+    "model": "describer"
+  },
+  {
+    "name": "Ballet Cream",
+    "hex": "#f2e6dc",
+    "ai": true,
+    "kind": "thing",
+    "description": "Tutu white, as pale as the foam on a saucer of coffee.",
+    "model": "describer"
+  },
+  {
+    "name": "Pale Khaki",
+    "hex": "#bfaf93",
+    "ai": true,
+    "kind": "plain",
+    "description": "Desert dust, lightened and worn, like well-used fatigues.",
+    "model": "describer"
+  },
+  {
+    "name": "Dark Yellow",
+    "hex": "#9b870d",
+    "ai": true,
+    "kind": "plain",
+    "description": "Olive, not dark or yellow, but what they might have in common.",
+    "model": "describer"
+  },
+  {
+    "name": "Rose Tan",
+    "hex": "#d4a09a",
+    "ai": true,
+    "kind": "plain",
+    "description": "Soft pink with a hint of peach, like the first blush of a rose.",
+    "model": "describer"
+  },
+  {
+    "name": "Moegi Green",
+    "hex": "#80a83e",
+    "ai": true,
+    "kind": "thing",
+    "reference": "Japanese moss",
+    "description": "Mossy, like the first green shoots after snow melts in Kyoto.",
+    "model": "describer"
+  },
+  {
+    "name": "Silver Rust",
+    "hex": "#a68d84",
+    "ai": true,
+    "kind": "thing",
+    "description": "Metallic sheen worn down to a warm, dusty nothing, like machinery left outdoors.",
+    "model": "describer"
+  },
+  {
+    "name": "Komorebi Haze",
+    "hex": "#7a4bb3",
+    "ai": true,
+    "kind": "mood",
+    "reference": "Japanese for tree shadows",
+    "description": "Rich purple mist that filters the sun through the leaves of a Japanese forest.",
+    "model": "describer"
+  },
+  {
+    "name": "Purple-Banded Top Hat",
+    "hex": "#977bff",
+    "ai": true,
+    "kind": "thing",
+    "reference": "top hat",
+    "description": "Periwinkle silk wrapped around a tall, flat crown, fit for a gentleman caller.",
+    "model": "describer"
+  },
+  {
+    "name": "Whisper Pink",
+    "hex": "#f2d2dc",
+    "ai": true,
+    "kind": "mood",
+    "description": "A quiet breath, a gentle voice, in the pale color of a flower's inside petal.",
+    "model": "describer"
+  },
+  {
+    "name": "Susu Green",
+    "hex": "#6b7768",
+    "ai": true,
+    "kind": "thing",
+    "reference": "susu, an informal money pooling scheme",
+    "description": "Muted grey-green, like the cash stashed in a susu savings club.",
+    "model": "describer"
+  },
+  {
+    "name": "Sponge Cake",
+    "hex": "#f2d28b",
+    "ai": true,
+    "kind": "thing",
+    "description": "Light as a warm oven treat, still soft from baking.",
+    "model": "describer"
+  },
+  {
+    "name": "Wine Bottle",
+    "hex": "#354a29",
+    "ai": true,
+    "kind": "thing",
+    "description": "Dark glass, almost black, holding something inside, wrapped in dark green shadows.",
+    "model": "describer"
   }
 ]
