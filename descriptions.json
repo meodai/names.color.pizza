@@ -270865,5 +270865,13 @@
     "kind": "thing",
     "description": "Dark glass, almost black, holding something inside, wrapped in dark green shadows.",
     "model": "describer"
+  },
+  {
+    "name": "Black Plum",
+    "hex": "#36202e",
+    "ai": true,
+    "kind": "thing",
+    "description": "Plum skin that's almost black, like the fruit that's fallen and been forgotten.",
+    "model": "describer"
   }
 ]
