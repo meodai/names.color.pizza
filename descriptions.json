@@ -22822,15 +22822,6 @@
     "model": "describer"
   },
   {
-    "name": "Black Forest",
-    "hex": "#5e6354",
-    "ai": true,
-    "kind": "place",
-    "reference": "Black Forest, Germany",
-    "description": "Dusty evergreen, like the forest floor where trees have stood for centuries.",
-    "model": "describer"
-  },
-  {
     "name": "Black Forest Blue",
     "hex": "#29485a",
     "ai": true,
@@ -24960,15 +24951,6 @@
     "kind": "reference",
     "reference": "Blood Omen: Legacy of Kain",
     "description": "Dark, gothic red, like a prophecy written in blood on a stone wall.",
-    "model": "describer"
-  },
-  {
-    "name": "Blood Orange",
-    "hex": "#d1001c",
-    "ai": true,
-    "kind": "thing",
-    "reference": "the fruit",
-    "description": "Deep red, like the flesh of a certain orange variety.",
     "model": "describer"
   },
   {
@@ -75270,14 +75252,6 @@
     "model": "claude"
   },
   {
-    "name": "Ebony Wood",
-    "hex": "#2c3227",
-    "ai": true,
-    "kind": "thing",
-    "description": "Dark, dense wood, almost black as the tree's own shadow.",
-    "model": "describer"
-  },
-  {
     "name": "Eburnean",
     "hex": "#ffffee",
     "ai": true,
@@ -114602,14 +114576,6 @@
     "model": "describer"
   },
   {
-    "name": "Hot Sand",
-    "hex": "#ccaa00",
-    "ai": true,
-    "kind": "thing",
-    "description": "Dunes at high noon, where only the shadows are cool.",
-    "model": "describer"
-  },
-  {
     "name": "Hot Sauce",
     "hex": "#ab4f41",
     "ai": true,
@@ -114737,15 +114703,6 @@
     "ai": true,
     "kind": "plain",
     "description": "Bright, eye-searing pink, as loud as its name.",
-    "model": "describer"
-  },
-  {
-    "name": "Hourglass",
-    "hex": "#e5e0d5",
-    "ai": true,
-    "kind": "thing",
-    "reference": "timekeeping device",
-    "description": "Pale dust sifted through a narrow neck.",
     "model": "describer"
   },
   {
@@ -183473,14 +183430,6 @@
     "model": "describer"
   },
   {
-    "name": "Plum Perfect",
-    "hex": "#aa1155",
-    "ai": true,
-    "kind": "pun",
-    "description": "Fruit that's not quite plum, nor perfect, but a bright magenta instead.",
-    "model": "describer"
-  },
-  {
     "name": "Plum Perfume",
     "hex": "#a489a3",
     "ai": true,
@@ -195969,15 +195918,6 @@
     "model": "describer"
   },
   {
-    "name": "Red Onion",
-    "hex": "#473442",
-    "ai": true,
-    "kind": "thing",
-    "reference": "the vegetable",
-    "description": "Purplish skin of a sweet onion, not the bright red it sounds like.",
-    "model": "describer"
-  },
-  {
     "name": "Red Orange",
     "hex": "#ff3f34",
     "ai": true,
@@ -203223,14 +203163,6 @@
     "kind": "thing",
     "reference": "blue tang fish",
     "description": "Regal blue, fit for a king, on the scales of a Caribbean surgeonfish.",
-    "model": "describer"
-  },
-  {
-    "name": "Royal Blush",
-    "hex": "#f26e54",
-    "ai": true,
-    "kind": "plain",
-    "description": "Pink fit for a monarch's cheek, flushed with pleasure or embarrassment.",
     "model": "describer"
   },
   {
@@ -264656,14 +264588,6 @@
     "model": "describer"
   },
   {
-    "name": "Wispy White",
-    "hex": "#ffc196",
-    "ai": true,
-    "kind": "plain",
-    "description": "Not white, but peachy, like a wisp of cirrus cloud at sunset.",
-    "model": "describer"
-  },
-  {
     "name": "Wisteria",
     "hex": "#a87dc2",
     "ai": true,
@@ -270872,6 +270796,82 @@
     "ai": true,
     "kind": "thing",
     "description": "Plum skin that's almost black, like the fruit that's fallen and been forgotten.",
+    "model": "describer"
+  },
+  {
+    "name": "Hot Sand",
+    "hex": "#d4a359",
+    "ai": true,
+    "kind": "thing",
+    "description": "Dunes at sunset, coarse grains glowing like embers.",
+    "model": "describer"
+  },
+  {
+    "name": "Royal Blush",
+    "hex": "#d9788c",
+    "ai": true,
+    "kind": "plain",
+    "description": "Pink as the queen's cheeks when she's caught smiling.",
+    "model": "describer"
+  },
+  {
+    "name": "Wispy White",
+    "hex": "#efeff6",
+    "ai": true,
+    "kind": "plain",
+    "description": "Cirrus cloud white, so thin it hardly casts a shadow.",
+    "model": "describer"
+  },
+  {
+    "name": "Plum Perfect",
+    "hex": "#5e2b4f",
+    "ai": true,
+    "kind": "pun",
+    "description": "Dark, rich plum, the fruit that's perfect in its own skin.",
+    "model": "describer"
+  },
+  {
+    "name": "Ebony Wood",
+    "hex": "#241c18",
+    "ai": true,
+    "kind": "thing",
+    "description": "Deeply grained, polished black wood from a tree with a persimmon cousin.",
+    "model": "describer"
+  },
+  {
+    "name": "Blood Orange",
+    "hex": "#d13314",
+    "ai": true,
+    "kind": "thing",
+    "reference": "the fruit",
+    "description": "Deep red, like the flesh of a certain orange, as vibrant as its peel.",
+    "model": "describer"
+  },
+  {
+    "name": "Red Onion",
+    "hex": "#722b4c",
+    "ai": true,
+    "kind": "thing",
+    "reference": "the vegetable",
+    "description": "Deep, rich plum, like the skin before it's sliced.",
+    "model": "describer"
+  },
+  {
+    "name": "Hourglass",
+    "hex": "#d8c8b0",
+    "ai": true,
+    "kind": "thing",
+    "reference": "hourglass, the time-measuring device",
+    "description": "Faded beige, like the worn wood of its frame.",
+    "model": "describer"
+  },
+  {
+    "name": "Black Forest",
+    "hex": "#1e2e24",
+    "ai": true,
+    "kind": "place",
+    "reference": "Black Forest, Germany",
+    "description": "Dark, dense German forest, where pines absorb every last ray.",
     "model": "describer"
   }
 ]
