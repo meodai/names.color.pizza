@@ -2006,12 +2006,6 @@ export async function initWall(root) {
     picker.classList.toggle("has-after", rest > 1);
   }
   picker.addEventListener("scroll", showModelEdges, { passive: true });
-  // the search as wide as the tabs and the list button under it, from one's left edge to the
-  // other's right (CSS, on a wide screen)
-  new ResizeObserver(() => {
-    const wide = listButton.getBoundingClientRect().right - picker.getBoundingClientRect().left;
-    if (wide > 0) document.documentElement.style.setProperty("--dock-w", `${wide}px`);
-  }).observe(picker.closest(".wall__dock"));
 
   function nearest(hex) {
     const [L, a, b] = rgbToOklab(hexToRgb(hex));

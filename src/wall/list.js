@@ -37,12 +37,11 @@ export function createList(root, wall) {
   const place = () => {
     const list = root.querySelector(".az__list");
     if (!list) return;
-    const find = rest(q("[data-find]"));
-    const onTop = find.top < innerHeight / 2;
-    const top = onTop ? find : rest(q("[data-menu]"));
+    // the menu button on a phone, the links on a wide screen
+    const top = rest(q("[data-menu]").offsetParent ? q("[data-menu]") : q(".wall__nav"));
     list.style.setProperty("--az-top", `${Math.round(top.bottom + top.top)}px`);
-    // and room at the end for whatever floats at the bottom: the models and lists, or the search
-    const below = [q(".wall__dock"), onTop ? null : q("[data-find]")]
+    // and room at the end for whatever floats at the bottom: the models and lists, and the search
+    const below = [q(".wall__dock"), q("[data-find]")]
       .map((el) => el && rest(el))
       .filter((b) => b && b.height && b.top > innerHeight / 2);
     const lowest = below.length ? Math.min(...below.map((b) => b.top)) : innerHeight;
