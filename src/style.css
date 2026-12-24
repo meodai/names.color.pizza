@@ -3031,8 +3031,7 @@ h2:hover > .anchor,
 }
 
 /* a color's page on a grid of twelve columns (four on a phone) inside each section's margins, the
-   art's aside: every part across all of them unless placed, the columns drawn as hairlines that
-   build down as a section comes in */
+   art's aside: every part across all of them unless placed */
 .color-page--detail {
   --cols: 4;
   --col-gap: var(--space-s);
@@ -3069,50 +3068,10 @@ h2:hover > .anchor,
   grid-column: 1 / -1;
 }
 
-.color-page--detail .slide:not(.color-art)::before {
-  --hair: color-mix(in srgb, currentColor 14%, transparent);
-  --step: calc((100% + var(--col-gap)) / var(--cols));
-  --col: calc(var(--step) - var(--col-gap));
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset-block: 0;
-  inset-inline: var(--gutter);
-  background: repeating-linear-gradient(
-    90deg,
-    var(--hair) 0 1px,
-    transparent 1px calc(var(--col) - 1px),
-    var(--hair) calc(var(--col) - 1px) var(--col),
-    transparent var(--col) var(--step)
-  );
-  transform-origin: top;
-  pointer-events: none;
-  animation: grid-in linear both;
-  animation-timeline: view();
-  animation-range: entry 0% entry 80%;
-}
-
 /* not the hero: the brand and the close button are in it, and would stay under the sections
    after it */
 .color-page--detail .slide.hero {
   isolation: auto;
-}
-
-/* the lines only where the parts sit on them: not on the intro, nor on the last word */
-.color-page--detail .slide:is(.hero, .footer)::before {
-  display: none;
-}
-
-@keyframes grid-in {
-  from {
-    scale: 1 0;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .color-page--detail .slide::before {
-    animation: none;
-  }
 }
 
 /* wide, a section's facts in a column of their own on the right, under its title */
