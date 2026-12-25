@@ -270873,5 +270873,13 @@
     "reference": "Black Forest, Germany",
     "description": "Dark, dense German forest, where pines absorb every last ray.",
     "model": "describer"
+  },
+  {
+    "name": "Witchy Purple",
+    "hex": "#241526",
+    "ai": true,
+    "kind": "plain",
+    "description": "Dark, almost-black purple, the color of a witch's cloak at midnight.",
+    "model": "describer"
   }
 ]
